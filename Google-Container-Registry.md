@@ -12,5 +12,6 @@ gcloud docker -- push gcr.io/invertible-star-216603/bitbank
 ```
 
 # おわりに
-Jupyterイメージの容量が大きすぎて失敗
+Jupyterイメージの容量が大きすぎて失敗。
+CloudBuilderAPIを使うことに
 

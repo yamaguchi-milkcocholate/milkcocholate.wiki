@@ -13,3 +13,7 @@
 ***
 ##### 参考にしたリンク集
 - [Qiita オブジェクト指向と10年戦ってわかったこと](https://qiita.com/tutinoco/items/6952b01e5fc38914ec4e)
+- [Qiita クラスの命名のアンチパターン](https://qiita.com/magicant/items/8134edf969f9629fa66e)
+- [Qiita うまくクラス名を付けるための参考情報](https://qiita.com/KeithYokoma/items/ee21fec6a3ebb5d1e9a8)
+- [Qiita うまくメソッド名を付けるための参考情報](https://qiita.com/KeithYokoma/items/2193cf79ba76563e3db6)
+- [Qiita Pythonを書き始める前に見るべきTips](https://qiita.com/icoxfog417/items/e8f97a6acad07903b5b0)

@@ -17,3 +17,4 @@
 - [Qiita うまくクラス名を付けるための参考情報](https://qiita.com/KeithYokoma/items/ee21fec6a3ebb5d1e9a8)
 - [Qiita うまくメソッド名を付けるための参考情報](https://qiita.com/KeithYokoma/items/2193cf79ba76563e3db6)
 - [Qiita Pythonを書き始める前に見るべきTips](https://qiita.com/icoxfog417/items/e8f97a6acad07903b5b0)
+- [メソッド名、迷った時に参考にできる単語一覧](https://blog.77jp.net/guidelines-for-variables-and-method-names-summary#i-61)

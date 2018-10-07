@@ -93,3 +93,10 @@ kubectl describe pod (pod-name)
 ```console
 kubectl delete service[svc] (service-name) 
 ```
+
+- CPUとメモリの使用量を確認する
+
+```console
+kubectl top pod
+```
+

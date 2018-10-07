@@ -58,9 +58,9 @@ kubectl expose deployment flask_web_app --type=LoadBalancer --port=5000 --name=f
 コンテナのプロセスが終了していて、再起動を繰り返している状態。
 ほとんどの場合、コンテナのプロセスが不正終了しているのが原因。
 - サービスで使うネットワークを確認する
-gcp : https://console.cloud.google.com/networking/addresses/list?folder=true&hl=ja&organizationId=true&project=invertible-star-216603&supportedpurview=project
+GCP: (VPCネットワーク 外部IPアドレス)[https://console.cloud.google.com/networking/addresses/list?folder=true&hl=ja&organizationId=true&project=invertible-star-216603&supportedpurview=project]
 
-##### (Qiita kubernetes : kubectlコマンド一覧)[https://qiita.com/suzukihi724/items/241f7241d297a2d4a55c]
+(Qiita kubernetes : kubectlコマンド一覧)[https://qiita.com/suzukihi724/items/241f7241d297a2d4a55c]
 - コンテナのログを確認する
 ```console
 kubectl -c (container-name) logs (pod-name)

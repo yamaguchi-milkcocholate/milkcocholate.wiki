@@ -27,8 +27,10 @@ docker push milkchocolate22/jupyter:latest
 docker push milkchocolate22/bitbank:latest
 ```
 ##### 3
+
 クラスタはGCPのUIで作成
 CloudShellからクラスタの環境設定
+
 ```console
 gcloud container clusters get-credentials (cluster-name) --zone=(cluster-zone)
 kubectl get nodes
@@ -54,28 +56,40 @@ kubectl expose deployment flask_web_app --type=LoadBalancer --port=5000 --name=f
 ```
 
 ### その他
+
 - CrashLoopBackOff
 コンテナのプロセスが終了していて、再起動を繰り返している状態。
 ほとんどの場合、コンテナのプロセスが不正終了しているのが原因。
+
 - サービスで使うネットワークを確認する
+
+
 GCP: (VPCネットワーク 外部IPアドレス)[https://console.cloud.google.com/networking/addresses/list?folder=true&hl=ja&organizationId=true&project=invertible-star-216603&supportedpurview=project]
+
 
 (Qiita kubernetes : kubectlコマンド一覧)[https://qiita.com/suzukihi724/items/241f7241d297a2d4a55c]
 - コンテナのログを確認する
+
 ```console
 kubectl -c (container-name) logs (pod-name)
 ```
+
 - サービスを確認する
+
 ```console
 kubectl get service
 kubectl describe service (service-name)
 ```
+
 - ポッドを確認する
+
 ```console
 kubectl get pods
 kubectl describe pod (pod-name)
 ```
+
 - サービスを削除する
+
 ```console
 kubectl delete service[svc] (service-name) 
 ```

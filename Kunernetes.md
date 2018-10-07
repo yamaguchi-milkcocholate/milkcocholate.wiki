@@ -52,3 +52,12 @@ kubectl get nodes
 kubectl describe pod (pod-id)
 
 ```
+
+### その他
+- CrashLoopBackOff
+コンテナのプロセスが終了していて、再起動を繰り返している状態。
+ほとんどの場合、コンテナのプロセスが不正終了しているのが原因。
+- コンテナのログを確認する
+```console
+kubectl -c (container-name) logs (pod-name)
+```

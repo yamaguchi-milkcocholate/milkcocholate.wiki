@@ -35,21 +35,21 @@ kubectl get nodes
 ```
 
 ##### 4
-環境設定ファイルから実行するだけ
+環境設定ファイルを使わない方法
+[kubectl for Docker Users => docker run](https://kubernetes.io/docs/reference/kubectl/docker-cli-to-kubectl/#docker-run)
+[Exposing an External IP Address to Access an Application in a Cluster => Creating a service for an application running in five pods => 4.](https://kubernetes.io/docs/tutorials/stateless-application/expose-external-ip-address/)
 
 ```console
 cd milkcocholate
 
-kubectl apply -f config/deployment-bitbank.yaml
-kubectl apply -f config/deployment-jupyter.yaml
-kubectl apply -f config/deployment-flask-web-app.yaml
+kubectl run --image=milkchocolate22/bitbank:latest bitbank --port=10080
+kubectl expose deployment bitbank --type=LoadBalancer --port=10080 --name=bitbank-http
 
-kubectl apply -f config/service-bitbank.yaml
-kubectl apply -f config/service-jupyter.yaml
-kubectl apply -f config/service-flask-web-app.yaml
+kubectl run --image=milkchocolate22/jupyter:latest jupyter --port=8888
+kubectl expose deployment jupyter --type=LoadBalancer --port=8888 --name=jupyter-http
 
-kubectl get nodes
-kubectl describe pod (pod-id)
+kubectl run --image=milkchocolate22/flask_web_app:latest flask_web_app --port=5000
+kubectl expose deployment flask_web_app --type=LoadBalancer --port=5000 --name=flask_web_app-http
 
 ```
 
@@ -57,7 +57,25 @@ kubectl describe pod (pod-id)
 - CrashLoopBackOff
 コンテナのプロセスが終了していて、再起動を繰り返している状態。
 ほとんどの場合、コンテナのプロセスが不正終了しているのが原因。
+- サービスで使うネットワークを確認する
+gcp : https://console.cloud.google.com/networking/addresses/list?folder=true&hl=ja&organizationId=true&project=invertible-star-216603&supportedpurview=project
+
+##### (Qiita kubernetes : kubectlコマンド一覧)[https://qiita.com/suzukihi724/items/241f7241d297a2d4a55c]
 - コンテナのログを確認する
 ```console
 kubectl -c (container-name) logs (pod-name)
+```
+- サービスを確認する
+```console
+kubectl get service
+kubectl describe service (service-name)
+```
+- ポッドを確認する
+```console
+kubectl get pods
+kubectl describe pod (pod-name)
+```
+- サービスを削除する
+```console
+kubectl delete service[svc] (service-name) 
 ```

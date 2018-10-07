@@ -1,7 +1,10 @@
-##### そりゅーしょん
+##### プロジェクト
 - [プロジェクトについて](https://github.com/yamaguchi-milkcocholate/milkcocholate/wiki/%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
 - [開発環境を整える](https://github.com/yamaguchi-milkcocholate/milkcocholate/wiki/%E9%96%8B%E7%99%BA%E7%92%B0%E5%A2%83%E3%82%92%E6%95%B4%E3%81%88%E3%82%8B)
 
+***
+##### python
+- [pythonのディレクトリあれこれ](https://github.com/yamaguchi-milkcocholate/milkcocholate/wiki/python%E3%81%AE%E3%83%87%E3%82%A3%E3%83%AC%E3%82%AF%E3%83%88%E3%83%AA%E3%81%82%E3%82%8C%E3%81%93%E3%82%8C)
 
 ***
 

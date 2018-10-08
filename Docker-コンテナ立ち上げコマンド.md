@@ -1,0 +1,62 @@
+## 最初に
+カレントディレクトリをmilkcocholateにする
+```console
+cd /hoge/foo/bar/path/to/milkcocholate
+```
+
+## flask_web_app
+#### Dockerイメージをダウンロード
+1. Dockerfileからイメージをつくる
+
+```console
+docker build -t milkchocolate22/flask_web_app:latest ./Flask_Web_App
+```
+
+2. DockerHubからイメージをpullする
+
+```console
+docker pull milkchocolate22/flask_web_app:latest
+```
+
+#### DockerイメージからDockerコンテナを立ち上げる
+```console
+docker run -d -v $PWD/Flask_Web_App:/home/app -p 5000:5000 --restart=always --name "FlaskWebApp" milkchocolate22/flask_web_app
+```
+
+## jupyter
+#### Dockerイメージをダウンロード
+1. Dockerfileからイメージをつくる
+
+```console
+docker build -t milkchocolate22/jupyter:latest ./Jupyter
+```
+
+2. DockerHubからイメージをpullする
+
+```console
+docker pull milkchocolate22/jupyter:latest
+```
+
+#### DockerイメージからDockerコンテナを立ち上げる
+```console
+docker run -d --rm -v $PWD/Jupyter/work:/home/jovyan/work -p 8888:8888 --name "Jupyter" milkchocolate22/jupyter
+```
+
+## bitbank
+#### Dockerイメージをダウンロード
+1. Dockerfileからイメージをつくる
+
+```console
+docker build -t milkchocolate22/bitbank:latest ./BitBank
+```
+
+2. DockerHubからイメージをpullする
+
+```console
+docker pull milkchocolate22/bitbank:latest
+```
+
+#### DockerイメージからDockerコンテナを立ち上げる
+```console
+docker run -d -v $PWD/BitBank:/home/bitbank -p 10080:10080 --restart=always --name "BitBank" milkchocolate22/bitbank
+```

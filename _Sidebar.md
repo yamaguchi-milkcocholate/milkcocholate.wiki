@@ -3,7 +3,10 @@
 - [開発環境を整える](https://github.com/yamaguchi-milkcocholate/milkcocholate/wiki/%E9%96%8B%E7%99%BA%E7%92%B0%E5%A2%83%E3%82%92%E6%95%B4%E3%81%88%E3%82%8B)
 
 - **modules**
-  - ga
+  - [datamanager](https://github.com/yamaguchi-milkcocholate/milkcocholate/wiki/datamanager)
+  - [fitnessfunction](https://github.com/yamaguchi-milkcocholate/milkcocholate/wiki/fitnessfunction)
+  - [ga](https://github.com/yamaguchi-milkcocholate/milkcocholate/wiki/ga)
+  - [scheduler](https://github.com/yamaguchi-milkcocholate/milkcocholate/wiki/scheduler)
 
 ***
 ##### Docker

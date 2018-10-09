@@ -37,9 +37,10 @@ kubectl get nodes
 ```
 
 ##### 4
-環境設定ファイルを使わない方法
-[kubectl for Docker Users => docker run](https://kubernetes.io/docs/reference/kubectl/docker-cli-to-kubectl/#docker-run)
-[Exposing an External IP Address to Access an Application in a Cluster => Creating a service for an application running in five pods => 4.](https://kubernetes.io/docs/tutorials/stateless-application/expose-external-ip-address/)
+###### 環境設定ファイルを使わない方法
+
+- [kubectl for Docker Users => docker run](https://kubernetes.io/docs/reference/kubectl/docker-cli-to-kubectl/#docker-run)
+- [Exposing an External IP Address to Access an Application in a Cluster => Creating a service for an application running in five pods => 4.](https://kubernetes.io/docs/tutorials/stateless-application/expose-external-ip-address/)
 
 ```console
 cd milkcocholate
@@ -54,6 +55,21 @@ kubectl run --image=milkchocolate22/flask_web_app:latest flask_web_app --port=50
 kubectl expose deployment flask_web_app --type=LoadBalancer --port=5000 --name=flask_web_app-http
 
 ```
+##### 環境ファイルを使う方法
+- [Connecting Applications with Services](https://kubernetes.io/docs/concepts/services-networking/connect-applications-service/)
+
+
+ポッドはコマンドで作成した後,GCPでYAMLを表示。それをコピペした。
+その後Volumesを設定してファイル書き込みを試してみる
+ [kubernetes => Volumes](https://kubernetes.io/docs/concepts/storage/volumes/)
+
+```
+hostPoth DirectoryOrCreate
+
+If nothing exists at the given path, an empty directory will be created there as needed with permission set to 0755, having the same group and ownership with Kubelet.
+
+```
+
 
 ### その他
 

@@ -63,6 +63,8 @@ kubectl expose deployment flask_web_app --type=LoadBalancer --port=5000 --name=f
 その後Volumesを設定してファイル書き込みを試してみる
  [kubernetes => Volumes](https://kubernetes.io/docs/concepts/storage/volumes/)
 
+[Kunernetes Volumesを使って書き込みたい](https://github.com/yamaguchi-milkcocholate/milkcocholate/wiki/Kunernetes-Volumes%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%A6%E6%9B%B8%E3%81%8D%E8%BE%BC%E3%81%BF%E3%81%9F%E3%81%84)
+
 **hostPath DirectoryOrCreate**
 
 > If nothing exists at the given path, an empty directory will be created there as needed with permission set to 0755, > > > having the same group and ownership with Kubelet.

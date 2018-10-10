@@ -73,6 +73,7 @@ cd DB
 
 ```console
 docker-compose build
+```
 
 2. DockerHubからイメージをpullする
 

@@ -60,3 +60,33 @@ docker pull milkchocolate22/bitbank:latest
 ```console
 docker run -d -v $PWD/BitBank:/home/bitbank -p 10080:10080 --restart=always --name "BitBank" milkchocolate22/bitbank
 ```
+
+## DB
+
+#### DB📁へ
+```console
+cd DB
+```
+
+#### Dockerイメージをダウンロード
+1. docker-compose.ymlからイメージをつくる
+
+```console
+docker-compose build
+
+2. DockerHubからイメージをpullする
+
+```console
+docker pull milkchocolate22/phpmyadmin:latest
+docker pull milkchocolate22/mariadb:latest
+```
+
+#### DockerイメージからDockerコンテナを立ち上げる
+```console
+docker-compose up -d
+```
+
+#### 一発でコンテナを立ち上げる(不要なイメージが残るので要削除)
+```console
+docker-compose up --build -d
+```

@@ -37,7 +37,7 @@ kubectl get nodes
 ```
 
 ##### 4
-###### 環境設定ファイルを使わない方法
+### 環境設定ファイルを使わない方法
 
 - [kubectl for Docker Users => docker run](https://kubernetes.io/docs/reference/kubectl/docker-cli-to-kubectl/#docker-run)
 - [Exposing an External IP Address to Access an Application in a Cluster => Creating a service for an application running in five pods => 4.](https://kubernetes.io/docs/tutorials/stateless-application/expose-external-ip-address/)
@@ -55,7 +55,7 @@ kubectl run --image=milkchocolate22/flask_web_app:latest flask_web_app --port=50
 kubectl expose deployment flask_web_app --type=LoadBalancer --port=5000 --name=flask_web_app-http
 
 ```
-##### 環境ファイルを使う方法
+### 環境ファイルを使う方法
 - [Connecting Applications with Services](https://kubernetes.io/docs/concepts/services-networking/connect-applications-service/)
 
 
@@ -65,10 +65,21 @@ kubectl expose deployment flask_web_app --type=LoadBalancer --port=5000 --name=f
 
 [Kunernetes Volumesを使って書き込みたい](https://github.com/yamaguchi-milkcocholate/milkcocholate/wiki/Kunernetes-Volumes%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%A6%E6%9B%B8%E3%81%8D%E8%BE%BC%E3%81%BF%E3%81%9F%E3%81%84)
 
-**hostPath DirectoryOrCreate**
+```console
+cd BitBank
+kubectl create -f deployment-bitbank.yaml
+kubectl create -f service-bitbank.yaml
 
-> If nothing exists at the given path, an empty directory will be created there as needed with permission set to 0755, > > > having the same group and ownership with Kubelet.
+cd Jupyter
+kubectl create -f deployment-jupyter.yaml
+kubectl create -f service-jupyter.yaml
 
+cd Flask_Web_App
+kubectl create -f deployment-flask_web_app.yaml
+kubectl create -f service-flask_web_app.yaml
+
+```
+なお、現在https通信には対応していない。
 
 ### その他
 

@@ -25,6 +25,7 @@
 - [Google Container Registry](https://github.com/yamaguchi-milkcocholate/milkcocholate/wiki/Google-Container-Registry)
 - [Google Source Repository](https://github.com/yamaguchi-milkcocholate/milkcocholate/wiki/Google-Source-Repository)
 - [Kunernetes](https://github.com/yamaguchi-milkcocholate/milkcocholate/wiki/Kunernetes)
+- [Kunernetes Volumesを使って書き込みたい](https://github.com/yamaguchi-milkcocholate/milkcocholate/wiki/Kunernetes-Volumes%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%A6%E6%9B%B8%E3%81%8D%E8%BE%BC%E3%81%BF%E3%81%9F%E3%81%84)
 
 ***
 ##### 参考にしたリンク集

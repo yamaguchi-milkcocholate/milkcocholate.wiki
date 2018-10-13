@@ -3,6 +3,7 @@
 - [開発環境を整える](https://github.com/yamaguchi-milkcocholate/milkcocholate/wiki/%E9%96%8B%E7%99%BA%E7%92%B0%E5%A2%83%E3%82%92%E6%95%B4%E3%81%88%E3%82%8B)
 
 - [学習のログを可視化する](https://github.com/yamaguchi-milkcocholate/milkcocholate/wiki/%E5%AD%A6%E7%BF%92%E3%81%AE%E3%83%AD%E3%82%B0%E3%82%92%E5%8F%AF%E8%A6%96%E5%8C%96%E3%81%99%E3%82%8B)
+- [python実行環境](https://github.com/yamaguchi-milkcocholate/milkcocholate/wiki/python%E5%AE%9F%E8%A1%8C%E7%92%B0%E5%A2%83)
 
 - **modules**
   - [datamanager](https://github.com/yamaguchi-milkcocholate/milkcocholate/wiki/datamanager)

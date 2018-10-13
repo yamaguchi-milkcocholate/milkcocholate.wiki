@@ -22,7 +22,7 @@
 ***
 
 ##### DataBase
-- [よく使うsql]()
+- [よく使うsql](https://github.com/yamaguchi-milkcocholate/milkcocholate/wiki/よく使うsql)
 
 ***
 

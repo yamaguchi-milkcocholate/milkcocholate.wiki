@@ -7,7 +7,7 @@ pycharmのTerminalやコマンドプロンプト、jupyter-notebookなどでpyth
 
 pycharmを使うことを前提にしています。
 
-#### ホストマシン環境
+## ホストマシン環境
 まず、今使っているpycharmが何をもとに実行しているか(どの翻訳機を使っているか)を調べる方法です。
 
 ```settings > Project: (プロジェクト名) > Project Interpreter```から見ることができます。
@@ -46,7 +46,7 @@ source deactivate
 deactivate
 ```
 
-#### Dockerコンテナ
+## Dockerコンテナ
 Dockerコンテナーはイメージを作成するときに、pythonや他のパッケージをインストールしています。
 
 クラウドではイメージを元にして環境を立ち上げるので、
@@ -58,7 +58,7 @@ Dockerコンテナーはイメージを作成するときに、pythonや他の�
 これも、```settings > Project: (プロジェクト名) > Project Interpreter```から追加できます。
 
 
-#### まとめ
+## まとめ
 一番簡単なのはAnacondaなどに全てのコンテナのパッケージを入れることだと思います。いちいち切り替えるのも面倒なので...。
 
 要らなくなった環境は削除すればいいので楽です。

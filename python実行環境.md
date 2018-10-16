@@ -20,6 +20,10 @@ pycharmを使うことを前提にしています。
 
 Anacondaが便利なので紹介します。
 
+なお、```activate```コマンドが使えない場合はパスが通っていないのが原因かもしれません。
+
+```~/Anaconda3/Script/activate```, ```~/Anaconda3/Script/activate.bat```があることが確認出来たら、```環境変数の設定```から```~/Anaconda3/Script```にパスを通してみてください。
+
 仮想環境一覧を見る
 ```console
 conda info -e

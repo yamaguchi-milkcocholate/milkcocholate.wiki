@@ -39,7 +39,7 @@ docker pull milkchocolate22/jupyter:latest
 
 #### DockerイメージからDockerコンテナを立ち上げる
 ```console
-docker run -d --rm -v $PWD/Jupyter/jovyan/work:/home/work -p 8888:8888 --name "Jupyter" milkchocolate22/jupyter
+docker run -d --rm -v $PWD/Jupyter/work:/home/jovyan/work -p 8888:8888 --name "Jupyter" milkchocolate22/jupyter
 ```
 
 ## bitbank

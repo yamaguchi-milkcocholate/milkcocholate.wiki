@@ -21,3 +21,8 @@ docker exec -it milkchocolate22/mariadb /bin/bash
 ```mysql
 mysql -u milkcocholate -p milkcocholate < /var/tmp/dump/hoge_dump.dump
 ```
+
+##### コマンドラインでpickleファイルを読む
+```console
+python -m pickle hoge.pkl
+```

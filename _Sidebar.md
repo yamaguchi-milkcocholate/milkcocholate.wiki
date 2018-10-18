@@ -24,7 +24,7 @@
 ***
 
 ##### DataBase
-- [よく使うsql](https://github.com/yamaguchi-milkcocholate/milkcocholate/wiki/%E3%82%88%E3%81%8F%E4%BD%BF%E3%81%86sql%E3%81%A8%E3%81%8B%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89)
+- [よく使うsqlとかコマンドとか](https://github.com/yamaguchi-milkcocholate/milkcocholate/wiki/%E3%82%88%E3%81%8F%E4%BD%BF%E3%81%86sql%E3%81%A8%E3%81%8B%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89)
 
 ***
 

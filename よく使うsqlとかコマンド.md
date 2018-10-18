@@ -26,3 +26,8 @@ mysql -u milkcocholate -p milkcocholate < /var/tmp/dump/hoge_dump.dump
 ```console
 python -m pickle hoge.pkl
 ```
+
+#### gitのキャッシュを削除
+```console
+git rm -r --cached . //ファイル全体キャッシュ削除
+```

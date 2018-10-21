@@ -10,7 +10,7 @@ docker exec -it milkchocolate22/mariadb /bin/bash
 ```
 
 ```mysql
-mysqldump --single-transsaction -u milkcocholate -p milkcocholate > /var/tmp/dump/bar_dump.dump
+mysqldump --single-transsaction -u milkcocholate -p milkcocholate > /var/tmp/dump/milkcocholate.dump
 ```
 
 ##### dumpファイルをインポートしたい
@@ -19,7 +19,7 @@ docker exec -it milkchocolate22/mariadb /bin/bash
 ```
 
 ```mysql
-mysql -u milkcocholate -p milkcocholate < /var/tmp/dump/hoge_dump.dump
+mysql -u milkcocholate -p milkcocholate < /var/tmp/dump/milkcocholate.dump
 ```
 
 ##### コマンドラインでpickleファイルを読む

@@ -10,7 +10,7 @@ docker exec -it milkchocolate22/mariadb /bin/bash
 ```
 
 ```mysql
-mysqldump --single-transsaction -u milkcocholate -p milkcocholate > /var/tmp/dump/milkcocholate.dump
+mysqldump --single-transaction -u milkcocholate -p milkcocholate > /var/tmp/dump/milkcocholate.dump
 ```
 
 ##### dumpファイルをインポートしたい

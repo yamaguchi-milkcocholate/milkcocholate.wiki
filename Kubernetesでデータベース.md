@@ -1,4 +1,4 @@
-# Persistent Volumesを作成
+## Persistent Volumesを作成
 ホストパスでPersistent Volumesをつくる。
 ```console
 pwd 
@@ -11,7 +11,7 @@ kubectl get pv
 kubectl describe pv/mariadb-hostpath-pv
 ```
 
-# ユーザーやルートのパスワードをSecretsで渡す
+## ユーザーやルートのパスワードをSecretsで渡す
 
 ```console
 kubectl create -f DB/MariaDB/deployment/db-secrets.yaml
@@ -31,11 +31,14 @@ echo -n "hogehoge"
 作成したアカウントに権限委譲。
 作成したアカウントでログイン。データベース操作が可能になった。
 
-# phpMyAdminを作成
+## phpMyAdminを作成
 Externam IPが発生しない例だったので、typeをLoadBalancerに変更。
 
 
+## バックアップ
+phpMyAdminが使えるようになったので、phpMyAdminから直接ホストマシンにsqlファイルでバックアップを取れるようになった。
 
-# 参考にした記事
+
+## 参考にした記事
 [KubernetesでWeb-AP-DBの3層アプリケーションが動くまで](https://qiita.com/hhiroshell/items/5e81cac3e9c059029837)
 [Oracle® Container Services for use with Kubernetes](https://docs.oracle.com/cd/E52668_01/E88884/html/kubectl-pod-yaml-deployments.html)

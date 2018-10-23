@@ -20,7 +20,7 @@ docker pull milkchocolate22/flask_web_app:latest
 
 #### DockerイメージからDockerコンテナを立ち上げる
 ```console
-docker run -d -v $PWD/Flask_Web_App:/home/app -p 5000:5000 --restart=always --name "FlaskWebApp" milkchocolate22/flask_web_app
+docker run -d -v $PWD/Flask_Web_App:/home/app -p 5000:5000 --restart=always --name "flask_web_app" milkchocolate22/flask_web_app
 ```
 
 ## jupyter
@@ -39,7 +39,7 @@ docker pull milkchocolate22/jupyter:latest
 
 #### DockerイメージからDockerコンテナを立ち上げる
 ```console
-docker run -d --rm -v $PWD/Jupyter/work:/home/jovyan/work -p 8888:8888 --name "Jupyter" milkchocolate22/jupyter
+docker run -d --rm -v $PWD/Jupyter/work:/home/jovyan/work -p 8888:8888 --name "jupyter" milkchocolate22/jupyter
 ```
 
 ## bitbank
@@ -58,7 +58,7 @@ docker pull milkchocolate22/bitbank:latest
 
 #### DockerイメージからDockerコンテナを立ち上げる
 ```console
-docker run -d -v $PWD/BitBank:/home/bitbank -p 10080:10080 --restart=always --name "BitBank" milkchocolate22/bitbank
+docker run -d -v $PWD/BitBank:/home/bitbank -p 10080:10080 --restart=always --name "bitbank" milkchocolate22/bitbank
 ```
 
 ## DB

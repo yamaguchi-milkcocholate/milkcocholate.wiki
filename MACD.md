@@ -1,0 +1,1 @@
+[株・FXに今すぐ活かせる チャートの読み方・使い方 - トレンドフォロー系指標「移動平均」と「MACD」 -](https://www.nomura.co.jp/learn/chart/page8.html)

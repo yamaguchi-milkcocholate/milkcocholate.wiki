@@ -6,6 +6,7 @@
 - [python実行環境](https://github.com/yamaguchi-milkcocholate/milkcocholate/wiki/python%E5%AE%9F%E8%A1%8C%E7%92%B0%E5%A2%83)
 - [データベースでのデータ共有](https://github.com/yamaguchi-milkcocholate/milkcocholate/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%83%BC%E3%82%B9%E3%81%A7%E3%81%AE%E3%83%87%E3%83%BC%E3%82%BF%E5%85%B1%E6%9C%89)
 - [ボリンジャーバンド](https://github.com/yamaguchi-milkcocholate/milkcocholate/wiki/%E3%83%9C%E3%83%AA%E3%83%B3%E3%82%B8%E3%83%A3%E3%83%BC%E3%83%90%E3%83%B3%E3%83%89)
+- [MACD](https://github.com/yamaguchi-milkcocholate/milkcocholate/wiki/MACD)
 
 - **modules**
   - [datamanager](https://github.com/yamaguchi-milkcocholate/milkcocholate/wiki/datamanager)

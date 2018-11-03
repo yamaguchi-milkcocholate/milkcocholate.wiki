@@ -75,8 +75,8 @@ kubectl create -f deployment-jupyter.yaml
 kubectl create -f service-jupyter.yaml
 
 cd Flask_Web_App
-kubectl create -f deployment-flask_web_app.yaml
-kubectl create -f service-flask_web_app.yaml
+kubectl create -f deployment-flask-web-app.yaml
+kubectl create -f service-flask-web-app.yaml
 
 ```
 なお、現在https通信には対応していない。

@@ -21,6 +21,15 @@ kubectl get secrets
 kubectl describe secret/dbsecret
 ```
 
+## 立ち上げ
+```console
+kubectl create -f DB/MariaDB/deployment/db-deployment.yaml
+```
+
+```console
+kubectl create -f DB/phpMyAdmin/deployment/deployment.yaml
+```
+
 ### base64でエンコード
 ```console
 echo -n "hogehoge"

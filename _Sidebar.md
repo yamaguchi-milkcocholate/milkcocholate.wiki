@@ -39,7 +39,7 @@
 - [Kunernetes](https://github.com/yamaguchi-milkcocholate/milkcocholate/wiki/Kunernetes)
 - [Kunernetes Volumesを使って書き込みたい](https://github.com/yamaguchi-milkcocholate/milkcocholate/wiki/Kunernetes-Volumes%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%A6%E6%9B%B8%E3%81%8D%E8%BE%BC%E3%81%BF%E3%81%9F%E3%81%84)
 - [Kubernetesでデータベース](https://github.com/yamaguchi-milkcocholate/milkcocholate/wiki/Kubernetes%E3%81%A7%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%83%BC%E3%82%B9)
-
+- [GCPでの立ち上げを一発で簡単にします。](https://github.com/yamaguchi-milkcocholate/milkcocholate/wiki/GCP%E3%81%A7%E3%81%AE%E7%AB%8B%E3%81%A1%E4%B8%8A%E3%81%92%E3%82%92%E4%B8%80%E7%99%BA%E3%81%A7%E7%B0%A1%E5%8D%98%E3%81%AB%E3%81%97%E3%81%BE%E3%81%99%E3%80%82)
 ***
 ##### 参考にしたリンク集
 - [Qiita オブジェクト指向と10年戦ってわかったこと](https://qiita.com/tutinoco/items/6952b01e5fc38914ec4e)

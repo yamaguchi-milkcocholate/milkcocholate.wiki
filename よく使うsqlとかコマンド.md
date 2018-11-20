@@ -1,3 +1,19 @@
+##### いらない実験のデータを全て消去したい
+実験を削除
+```sql
+delete from `experiments` where `id` in (1, 2, 3, ...)
+```
+
+実験がないpopulationを削除
+```sql
+delete from `populations` where `experiment_id` not in (select `id` from `experiments`)
+```
+
+populationがないログを削除
+```sql
+delete from `experiment_logs` where `population_id` not in (select `id` from `populations`)
+```
+
 ##### AUTO_INCREMENTを初期化したい
 ```sql
 ALTER TABLE table_name AUTO_INCREMENT = 1

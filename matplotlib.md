@@ -1,0 +1,2 @@
+[Qiita Python3をインストールしてmatplotlibでグラフを表示する](https://qiita.com/itoru257/items/c52cab383eaae4a242d4)
+[Qiita 早く知っておきたかったmatplotlibの基礎知識、あるいは見た目の調整が捗るArtistの話](https://qiita.com/skotaro/items/08dc0b8c5704c94eafb9)

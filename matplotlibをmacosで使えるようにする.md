@@ -1,1 +1,0 @@
-[Qiita ython3をインストールしてmatplotlibでグラフを表示する](https://qiita.com/itoru257/items/c52cab383eaae4a242d4)

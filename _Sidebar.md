@@ -7,6 +7,7 @@
 - [データベースでのデータ共有](https://github.com/yamaguchi-milkcocholate/milkcocholate/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%83%BC%E3%82%B9%E3%81%A7%E3%81%AE%E3%83%87%E3%83%BC%E3%82%BF%E5%85%B1%E6%9C%89)
 - [ボリンジャーバンド](https://github.com/yamaguchi-milkcocholate/milkcocholate/wiki/%E3%83%9C%E3%83%AA%E3%83%B3%E3%82%B8%E3%83%A3%E3%83%BC%E3%83%90%E3%83%B3%E3%83%89)
 - [MACD](https://github.com/yamaguchi-milkcocholate/milkcocholate/wiki/MACD)
+- [売却ボットについて](https://github.com/yamaguchi-milkcocholate/milkcocholate/wiki/%E5%A3%B2%E5%8D%B4%E3%83%9C%E3%83%83%E3%83%88%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
 
 - **modules**
   - [datamanager](https://github.com/yamaguchi-milkcocholate/milkcocholate/wiki/datamanager)

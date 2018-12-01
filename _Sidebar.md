@@ -27,6 +27,7 @@
 - [pickleファイル](https://github.com/yamaguchi-milkcocholate/milkcocholate/wiki/pickle%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB)
 - [Dictionary](https://github.com/yamaguchi-milkcocholate/milkcocholate/wiki/Dictionary)
 - [matplotlib](https://github.com/yamaguchi-milkcocholate/milkcocholate/wiki/matplotlib)
+- [タイムソーンの変更(クラウドでは重要)](https://github.com/yamaguchi-milkcocholate/milkcocholate/wiki/%E3%82%BF%E3%82%A4%E3%83%A0%E3%82%BE%E3%83%BC%E3%83%B3%E3%81%AE%E5%A4%89%E6%9B%B4(%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89%E3%81%A7%E3%81%AF%E9%87%8D%E8%A6%81))
 
 ***
 
